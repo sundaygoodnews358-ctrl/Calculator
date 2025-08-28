@@ -1,0 +1,26 @@
+.avatar {
+
+    width: 150px;
+
+
+   
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+
+}
+
+.card{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+.border-blue{
+     border: 1px dotted blue;
+
+}
